@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <titl></titl>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            width: 100vw;
+            height: 100vh;
+            background-color:rgb(146, 146, 243) ;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .box{
+            width: 400px;
+            height: 600px;
+            background-color:rgb(255, 239, 239) ;
+            border-radius: 20px;
+             display: flex;
+             flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+        .box img{
+            width: 100%;
+            height: 30%;
+            border-top-left-radius: 20px;
+            border-top-right-radius: 20px;
+        }
+        #hp{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px; 
+            margin: 20px;
+
+        }
+        #amountbox{
+            width: 80%;
+            height: 10%;
+            background-color:rgb(99, 220, 231) ;
+            border-radius: 10px;
+        }
+        #payment{
+             width: 80%;
+            height: 9%;
+            background-color:rgb(35, 59, 86) ;
+            border-radius: 10px;
+
+        }
+        .canclebox{
+            font-weight: bold;
+            
+        }
+        #amountbox{
+            display: flex;
+            flex-direction: row;
+            justify-content:center;
+            align-items: center;
+            /* margin: 10px; */
+            padding: 10px;
+            justify-content: space-between;
+            
+        }
+        .leftbox{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .leftbox1 img{
+            width: 30px;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">
+            <img src="RAM.jpg">
+            <div id="hp">
+                <h2>Order Summery</h2>
+                <p>
+                 Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatum cum dicta incidunt autem nobis doloremque perspiciatis in aperiam? Nulla aliquid quaerat tempore minus nesciunt soluta iure quasi error consequuntur numquam!
+                </p>
+            </div>
+            <div id="amountbox">
+                <div class="leftbox">
+                    <div class="leftbox1">
+                      <img src="images.jpeg" alt="">
+                    </div>
+                    <div class="leftbox2">
+                        <p>Annual Plan</p>
+                        <p>$99.9/year</p>
+
+                    </div>
+
+                </div>
+                <div class="rightbox">
+                    <a href="#">Change</a>
+                </div>
+
+
+            </div>
+            <button id="payment">
+                Procude to Payment
+            </button>
+            <div class="canclebox">
+                Cancle Order
+            </div>
+        </div>
+         
+        
+    </div>
+</body>
+</html>
